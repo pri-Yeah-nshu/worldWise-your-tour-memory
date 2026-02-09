@@ -1,0 +1,76 @@
+{
+  "cities": [
+    {
+      "id": "6cdd",
+      "cityName": "Indore",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-09-01T20:21:23.763Z",
+      "notes": "college",
+      "position": {
+        "lat": "22.716656784346625",
+        "lng": "75.86471557617189"
+      }
+    },
+    {
+      "id": "bdb4",
+      "cityName": "Bangkok",
+      "country": "Thailand",
+      "emoji": "🇹🇭",
+      "date": "2025-09-02T11:28:19.666Z",
+      "notes": "kho sang Road was lit",
+      "position": {
+        "lat": "13.78473654934022",
+        "lng": "100.38208007812501"
+      }
+    },
+    {
+      "id": "c3f7",
+      "cityName": "Delhi",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-09-02T11:29:00.446Z",
+      "notes": "chaos",
+      "position": {
+        "lat": "28.69058765425071",
+        "lng": "77.255859375"
+      }
+    },
+    {
+      "id": "dcf1",
+      "cityName": "Rishikesh",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-09-02T18:42:10.804Z",
+      "notes": "adventure",
+      "position": {
+        "lat": "30.14512718337613",
+        "lng": "78.22265625000001"
+      }
+    },
+    {
+      "id": "1350",
+      "cityName": "Chahar Burjak",
+      "country": "Afghanistan",
+      "emoji": "🇦🇫",
+      "date": "2025-09-06T19:04:26.429Z",
+      "notes": "",
+      "position": {
+        "lat": "30.486550842588485",
+        "lng": "62.49023437500001"
+      }
+    },
+    {
+      "id": "9555",
+      "cityName": "Myagde",
+      "country": "Nepal",
+      "emoji": "🇳🇵",
+      "date": "2025-09-06T19:14:31.198Z",
+      "notes": "",
+      "position": {
+        "lat": "27.994401411046148",
+        "lng": "84.11132812500001"
+      }
+    }
+  ]
+}
